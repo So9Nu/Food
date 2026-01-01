@@ -1,70 +1,158 @@
-# Getting Started with Create React App
+# Delicious Food - Restaurant Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A professional, fully responsive restaurant website built with React.js for Delicious Food restaurant in Kathmandu, Nepal.
 
-## Available Scripts
+## 🍜 Features
 
-In the project directory, you can run:
+- **Modern Design**: Clean and attractive UI with smooth animations
+- **Fully Responsive**: Works perfectly on desktop, tablet, and mobile devices
+- **Interactive Components**: 
+  - Sticky navigation header with search functionality
+  - User authentication (Login/Sign Up)
+  - Customer reviews and ratings system
+  - Interactive menu with category filters
+  - Order form with validation
+  - Contact page with Google Maps integration
+  - Blog section
 
-### `npm start`
+## 🇳🇵 About
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Located in Kathmandu, Nepal, Delicious Food serves authentic Nepali cuisine along with international favorites.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Menu Highlights
+- Traditional Nepali Momos (Steamed, Fried, Jhol, C-Momos)
+- Thukpa (Tibetan Noodle Soup)
+- Chow Mein
+- Sekuwa
+- Western dishes (Burgers, Pasta, Fried Chicken)
 
-### `npm test`
+## 📍 Location
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+**Address**: Kathmandu, Nepal (Thamel, New Road)
 
-### `npm run build`
+**Contact**:
+- Phone: +977 9800000000, +977 9811111111
+- Email: sonujaishwal@gmail.com
+- Owner: Sonu Jaishwal
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+**Hours**: Mon - Sun: 9:00 AM - 10:00 PM
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🚀 Technologies Used
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- React.js
+- JavaScript (ES6+)
+- CSS3 with custom animations
+- Font Awesome Icons
+- Google Fonts (Playfair Display, Satisfy)
+- Google Maps API
 
-### `npm run eject`
+## 💻 Installation
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+# Clone the repository
+git clone https://github.com/So9Nu/Food.git
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+# Navigate to project directory
+cd delicious-food-react
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+# Install dependencies
+npm install
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+# Start development server
+npm start
+```
 
-## Learn More
+The application will open at `http://localhost:3000`
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 📦 Build for Production
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+npm run build
+```
 
-### Code Splitting
+This creates an optimized production build in the `build` folder.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🎨 Features Overview
 
-### Analyzing the Bundle Size
+### Header & Navigation
+- Sticky navigation bar
+- Mobile-responsive hamburger menu
+- Search overlay with close button
+- Shopping cart icon
+- User login/signup functionality
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Home Section
+- Eye-catching hero banner
+- Call-to-action buttons
 
-### Making a Progressive Web App
+### About Section
+- Restaurant introduction
+- Service highlights (Free Delivery, Easy Payments, 24/7 Service)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### Popular Foods
+- Showcase of most popular dishes
+- Pricing in NPR (Nepali Rupees)
+- Star ratings
+- Location tags
 
-### Advanced Configuration
+### Menu
+- Filterable by category (All, Nepali Food, Western Food)
+- 12+ food items
+- Interactive cards with hover effects
+- Add to cart functionality
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### Ratings & Reviews
+- Average rating display
+- Customer testimonials
+- Interactive review submission form
+- Rating with stars (1-5)
 
-### Deployment
+### Order Form
+- Complete order details collection
+- Special instructions field
+- Form validation
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### Contact Us
+- Owner information
+- Multiple contact methods
+- Google Maps integration
+- Social media links
+- Contact form
 
-### `npm run build` fails to minify
+### Blog Section
+- Food articles and recipes
+- Chef insights
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 📱 Responsive Design
+
+The website is fully responsive and optimized for:
+- Desktop (1920px and above)
+- Laptop (1024px - 1919px)
+- Tablet (768px - 1023px)
+- Mobile (320px - 767px)
+
+## 🎯 Color Scheme
+
+- Primary Green: #27ae60
+- Dark Blue: #130f40
+- Light Gray: #f7f7f7
+- White: #fff
+
+## 👨‍💻 Developer
+
+**Sonu Jaishwal**
+- Email: sonujaishwal@gmail.com
+- Location: Kathmandu, Nepal
+
+## 📄 License
+
+© 2026 Delicious Food Nepal. All Rights Reserved.
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome!
+
+## ⭐ Show your support
+
+Give a ⭐️ if you like this project!
+
